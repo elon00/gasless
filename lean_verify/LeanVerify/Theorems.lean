@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms gasless_reentrancy_blocked
+#print axioms gasless_underpaid_rejected
+#print axioms gasless_zero_owner_rejected
+#print axioms gasless_mint_preserves_cap
+#print axioms gasless_mint_conserves_supply_diff
+end LeanVerify
